@@ -1,0 +1,9 @@
+# This file provides instructions for Large Language Models (LLMs).
+# The syntax is similar to robots.txt.
+# To allow all LLMs to use your content:
+User-agent: *
+Allow: /
+
+# To disallow all LLMs from using your content:
+# User-agent: *
+# Disallow: /
